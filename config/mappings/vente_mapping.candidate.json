@@ -1,0 +1,22 @@
+{
+  "_status": "validated",
+  "_source_file": "Stock On Hand.csv",
+  "validated_mapping": {
+    "company": "DATAAREAID",
+    "item_id": "ITEMID",
+    "inventory_dimension_id": "INVENTDIMID",
+
+    "available_physical_stock": "AVAILPHYSICAL",
+    "total_physical_stock": "PHYSICALINVENT",
+    "reserved_physical_stock": "RESERVPHYSICAL",
+
+    "posted_qty": "POSTEDQTY",
+    "received_qty": "RECEIVED",
+    "deducted_qty": "DEDUCTED",
+    "registered_qty": "REGISTERED",
+    "picked_qty": "PICKED",
+
+    "posted_value": "POSTEDVALUE",
+    "physical_value": "PHYSICALVALUE"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "_status": "candidate",
+  "_source_file": "Achat Stagaires.csv",
+  "_notes": [
+    "Mapping initial base sur le profilage metadata-only.",
+    "Tous les champs restent a valider avec l'encadrante avant usage metier.",
+    "Aucune colonne supplier_name n'est proposee car l'information fournisseur n'apparait pas dans le fichier profile."
+  ],
+  "mappings": {
+    "purchase_order_id": {
+      "source_column": "PurchId",
+      "status": "probable"
+    },
+    "item_reference": {
+      "source_column": "ITEMID",
+      "status": "probable"
+    },
+    "quantity_ordered": {
+      "candidate_source_columns": [
+        "PURCHQTY",
+        "QTYORDERED"
+      ],
+      "status": "a_confirmer",
+      "_notes": "Le choix entre PURCHQTY et QTYORDERED doit etre confirme."
+    },
+    "unit_price": {
+      "candidate_source_columns": [
+        "PURCHPRICE",
+        "PRICEUNIT"
+      ],
+      "status": "a_confirmer",
+      "_notes": "Le choix entre PURCHPRICE et PRICEUNIT doit etre confirme."
+    },
+    "line_amount": {
+      "source_column": "LINEAMOUNT",
+      "status": "probable"
+    },
+    "currency": {
+      "source_column": "CURRENCYCODE",
+      "status": "probable"
+    },
+    "company": {
+      "candidate_source_columns": [
+        "Company",
+        "DATAAREAID"
+      ],
+      "status": "a_confirmer",
+      "_notes": "Le choix entre Company et DATAAREAID doit etre confirme."
+    },
+    "requested_shipping_date": {
+      "source_column": "SHIPPINGDATEREQUESTED",
+      "status": "probable"
+    },
+    "confirmed_shipping_date": {
+      "source_column": "SHIPPINGDATECONFIRMED",
+      "status": "probable"
+    },
+    "purchase_status": {
+      "source_column": "Purch_status",
+      "status": "probable"
+    }
+  }
+}

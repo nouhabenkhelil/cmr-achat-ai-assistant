@@ -1,0 +1,24 @@
+{
+  "_status": "validated",
+  "_source_file": "SALES Stagaires.csv",
+  "validated_mapping": {
+    "item_id": "ITEMID",
+    "sales_id": "SALESID",
+    "qty_ordered": "QTYORDERED",
+    "sales_price": "SALESPRICE",
+    "currency_code": "CURRENCYCODE",
+    "line_amount": "LINEAMOUNT",
+    "confirmed_delivery": "CONFIRMEDDLV",
+    "sales_unit": "SALESUNIT",
+    "price_unit": "PRICEUNIT",
+    "customer_account": "CUSTACCOUNT",
+    "remaining_inventory_physical": "REMAININVENTPHYSICAL",
+    "shipping_date_requested": "SHIPPINGDATEREQUESTED",
+    "shipping_date_confirmed": "SHIPPINGDATECONFIRMED",
+    "receipt_date_requested": "RECEIPTDATEREQUESTED",
+    "receipt_date_confirmed": "RECEIPTDATECONFIRMED",
+    "quantity": "QTY",
+    "sales_status": "sales_status",
+    "company": "dataAreaId"
+  }
+}

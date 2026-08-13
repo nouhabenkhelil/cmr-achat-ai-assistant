@@ -1,0 +1,14 @@
+{
+  "supplier_name": "<nom_colonne_fournisseur_dans_excel>",
+  "purchase_order_id": "<nom_colonne_commande_dans_excel>",
+  "order_date": "<nom_colonne_date_commande_dans_excel>",
+  "delivery_date": "<nom_colonne_date_livraison_dans_excel>",
+  "item_reference": "<nom_colonne_reference_article_dans_excel>",
+  "item_description": "<nom_colonne_description_article_dans_excel>",
+  "quantity_ordered": "<nom_colonne_quantite_commandee_dans_excel>",
+  "quantity_received": "<nom_colonne_quantite_recue_dans_excel>",
+  "unit_price": "<nom_colonne_prix_unitaire_dans_excel>",
+  "total_amount": "<nom_colonne_montant_total_dans_excel>",
+  "currency": "<nom_colonne_devise_dans_excel>",
+  "order_status": "<nom_colonne_statut_commande_dans_excel>"
+}

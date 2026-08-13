@@ -1,0 +1,15 @@
+{
+  "_status": "validated",
+  "_source_file": "Production Stagaires.csv",
+  "validated_mapping": {
+    "production_date_wip": "DATEWIP",
+    "production_hours": "HOURS",
+    "manufacturing_order_id": "TransRefId",
+    "item_id": "ITEMID",
+    "production_status": "ProdStatus",
+    "backorder_status": "BackOrderStatus",
+    "qty_good": "QTYGOOD",
+    "qty_error": "QTYERROR",
+    "qty_scheduled": "QTYSched"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "_status": "candidate",
+  "_notes": [
+    "Mapping initial base sur le profilage metadata-only.",
+    "Les deux sous-sections stock_movements et stock_on_hand restent a confirmer avec l'encadrante.",
+    "Aucun KPI definitif n'est defini dans ce fichier."
+  ],
+  "stock_movements": {
+    "_source_file": "Stock Stagiaires.csv",
+    "_domain_assumption": "mouvements de stock probables",
+    "mappings": {
+      "movement_quantity": {
+        "source_column": "QTY",
+        "status": "probable"
+      },
+      "item_reference": {
+        "source_column": "ITEMID",
+        "status": "probable"
+      },
+      "inventory_dimension_id": {
+        "source_column": "INVENTDIMID",
+        "status": "probable"
+      },
+      "financial_date": {
+        "source_column": "DATEFINANCIAL",
+        "status": "probable"
+      },
+      "physical_date": {
+        "source_column": "DatePhysical",
+        "status": "probable"
+      },
+      "currency": {
+        "source_column": "CURRENCYCODE",
+        "status": "probable"
+      },
+      "company": {
+        "source_column": "Company",
+        "status": "probable"
+      },
+      "inventory_transaction_id": {
+        "source_column": "INVENTTRANSID",
+        "status": "probable"
+      },
+      "reference_id": {
+        "source_column": "REFERENCEID",
+        "status": "probable"
+      }
+    }
+  },
+  "stock_on_hand": {
+    "_source_file": "Stock On Hand.csv",
+    "_domain_assumption": "etat de stock disponible probable",
+    "mappings": {
+      "company": {
+        "source_column": "DATAAREAID",
+        "status": "probable"
+      },
+      "item_reference": {
+        "source_column": "ITEMID",
+        "status": "probable"
+      },
+      "inventory_dimension_id": {
+        "source_column": "INVENTDIMID",
+        "status": "probable"
+      },
+      "available_physical_quantity": {
+        "source_column": "AVAILPHYSICAL",
+        "status": "probable"
+      },
+      "physical_inventory_quantity": {
+        "source_column": "PHYSICALINVENT",
+        "status": "probable"
+      },
+      "posted_quantity": {
+        "source_column": "POSTEDQTY",
+        "status": "probable"
+      },
+      "ordered_quantity": {
+        "source_column": "ORDERED",
+        "status": "probable"
+      },
+      "on_order_quantity": {
+        "source_column": "ONORDER",
+        "status": "probable"
+      },
+      "accounting_currency": {
+        "source_column": "ACCOUNTINGCURRENCY",
+        "status": "probable"
+      }
+    }
+  }
+}

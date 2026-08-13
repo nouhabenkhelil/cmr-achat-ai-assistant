@@ -1,0 +1,22 @@
+{
+  "_status": "validated",
+  "_source_file": "purchase Stagaire.csv",
+  "validated_mapping": {
+    "item_id": "ITEMID",
+    "purchase_quantity": "PURCHQTY",
+    "purchase_price": "PURCHPRICE",
+    "purchase_unit": "PURCHUNIT",
+    "line_amount": "LINEAMOUNT",
+    "currency_code": "CURRENCYCODE",
+    "data_area_id": "DATAAREAID",
+    "quantity_ordered": "QTYORDERED",
+    "price_unit": "PRICEUNIT",
+    "shipping_date_requested": "SHIPPINGDATEREQUESTED",
+    "shipping_date_confirmed": "SHIPPINGDATECONFIRMED",
+    "remaining_inventory_physical": "REMAININVENTPHYSICAL",
+    "quantity_ordered_secondary": "QTYORDERED.1",
+    "purchase_status": "Purch_status",
+    "purchase_id": "PURCHID",
+    "account_number": "ACCOUNTNUM"
+  }
+}
